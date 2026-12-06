@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How I run 25+ AI agents on Grok · David Adam Shirley</title>
+<meta name="description" content="The backstory of Grok Crew: how I organise 25+ specialised assistants on Grok Bot, with a coordinator, scheduled routines, handoffs to coding agents and hard guardrails.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How I run 25+ AI agents on Grok">
+<meta property="og:description" content="Six groups, one coordinator, scheduled routines, approval gates, and the lessons that became Grok Crew.">
+<meta property="og:url" content="https://davidadamshirley.github.io/portfolio/case-study.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@xdas83">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A0%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="top" aria-label="Main"><div class="wrap">
+  <a class="brand" href="index.html">← David Adam Shirley</a>
+  <a href="#setup">Setup</a>
+  <a href="#routines">Routines</a>
+  <a href="#lessons">Lessons</a>
+  <a href="#crew">Grok Crew</a>
+</div></nav>
+
+<header class="hero" style="padding:70px 0 30px"><div class="wrap">
+  <span class="eyebrow">Case study · the backstory of Grok Crew</span>
+  <h1>How I run <span class="grad">25+ AI agents</span> on Grok</h1>
+  <p class="lead">One coordinator, six groups of specialised assistants, scheduled routines, and a few hard rules that keep it all trustworthy.</p>
+</div></header>
+
+<main id="main">
+<article id="setup">
+  <p class="pull">I don't have one giant assistant. I have 25+ small, specialised ones, each with a clear job, and one of them keeps the others coordinated.</p>
+  <p>I run 25+ specialised assistants on Grok Bot, organised into six groups. In the sidebar every bot carries its group emoji in front of its name, so I can find the right one at a glance.</p>
+</article>
+
+<div class="big">
+  <div class="diagram">
+  <svg viewBox="0 0 1000 760" role="img" aria-labelledby="dt dd" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+    <title id="dt">Diagram of the Grok Bot setup</title>
+    <desc id="dd">A central Chief of Staff coordinator connects to six groups of bots: Travel, Languages, Content and books, Work and grants, PhD, and Life admin. It hands heavy work to coding command-line agents and receives handoffs from other AI tools through a form. A shared memory of preferences and rules sits beneath it. Clock icons mark scheduled routines.</desc>
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b4b4d6"/></marker>
+      <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ff4fa3"/></marker>
+      <symbol id="clk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#10102a" stroke="#ffb627" stroke-width="2.4"/><path d="M12 6v6l4 2.5" stroke="#ffb627" stroke-width="2.4" fill="none" stroke-linecap="round"/></symbol>
+      <linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#ff4fa3"/><stop offset=".5" stop-color="#8b5cff"/><stop offset="1" stop-color="#27d3ff"/></linearGradient>
+    </defs>
+    <style>
+      .t{fill:var(--ink)} .m{fill:var(--mute)} .h{font-weight:800;font-size:21px} .l{font-size:16px} .s{font-size:14px} .lab{font-size:14px;font-style:italic}
+    </style>
+
+    <!-- arrows -->
+    <g stroke="#b4b4d6" stroke-width="2.6" fill="none" marker-end="url(#ar)">
+      <path d="M410 345 L215 196"/>
+      <path d="M500 328 L500 196"/>
+      <path d="M590 345 L785 196"/>
+      <path d="M410 415 L215 566"/>
+      <path d="M500 484 L500 566"/>
+      <path d="M590 415 L785 566"/>
+    </g>
+    <g stroke="#ff4fa3" stroke-width="3.4" fill="none" stroke-dasharray="9 6">
+      <path d="M350 380 L276 380" marker-end="url(#ap)"/>
+      <path d="M724 380 L650 380" marker-end="url(#ap)"/>
+    </g>
+    <text class="lab m" x="313" y="366" text-anchor="middle">heavy work</text>
+    <text class="lab m" x="687" y="366" text-anchor="middle">handoffs</text>
+
+    <!-- centre -->
+    <ellipse cx="500" cy="380" rx="150" ry="52" fill="url(#cg)"/>
+    <text x="500" y="376" text-anchor="middle" fill="#fff" font-weight="800" font-size="22">Chief of Staff</text>
+    <text x="500" y="400" text-anchor="middle" fill="#fff" font-size="16">(coordinator)</text>
+    <rect x="378" y="445" width="244" height="38" rx="19" fill="#27d3ff" fill-opacity=".18" stroke="#27d3ff" stroke-width="2"/>
+    <text class="t s" x="500" y="469" text-anchor="middle">Shared memory: preferences &amp; rules</text>
+
+    <!-- side boxes -->
+    <rect x="20" y="322" width="256" height="116" rx="18" fill="#ff4fa3" fill-opacity=".16" stroke="#ff4fa3" stroke-width="2.5"/>
+    <text class="t h" x="38" y="352">⌨️ Coding agents</text>
+    <text class="t s" x="38" y="378">Claude Code · Codex · Gemini</text>
+    <text class="m s" x="38" y="400">Coding, rendering, long drafting</text>
+    <text class="m s" x="38" y="420">on a shared Linux box</text>
+
+    <rect x="724" y="322" width="256" height="116" rx="18" fill="#b6ff3b" fill-opacity=".14" stroke="#b6ff3b" stroke-width="2.5"/>
+    <text class="t h" x="742" y="352">📝 Handoff form</text>
+    <text class="t s" x="742" y="378">Other AI tools post</text>
+    <text class="t s" x="742" y="398">end-of-session handoffs;</text>
+    <text class="t s" x="742" y="418">Grok Bot files them</text>
+
+    <!-- clusters top -->
+    <rect x="20" y="20" width="290" height="172" rx="20" fill="#27d3ff" fill-opacity=".15" stroke="#27d3ff" stroke-width="2.5"/>
+    <text class="t h" x="40" y="54">✈️ Travel</text>
+    <text class="t l" x="40" y="90">One bot per trip</text>
+    <text class="t l" x="40" y="116">City Walks planner</text>
+
+    <rect x="355" y="20" width="290" height="172" rx="20" fill="#ffb627" fill-opacity=".15" stroke="#ffb627" stroke-width="2.5"/>
+    <text class="t h" x="375" y="54">🗣️ Languages</text>
+    <text class="t l" x="375" y="90">One merged tutor bot</text>
+    <text class="m l" x="375" y="116">Spanish · Indonesian · Japanese</text>
+
+    <rect x="690" y="20" width="290" height="172" rx="20" fill="#ff4fa3" fill-opacity=".15" stroke="#ff4fa3" stroke-width="2.5"/>
+    <text class="t h" x="710" y="54">🎬 Content &amp; books</text>
+    <text class="t s" x="710" y="80">Data Settles It · Hand to Source</text>
+    <text class="t s" x="710" y="100">Puzzle Books · Nationhood Games</text>
+    <text class="m s" x="710" y="120">+ short-form experiments</text>
+    <use href="#clk" x="708" y="138" width="24" height="24"/>
+    <text class="t s" x="738" y="156">Sat ideas · Sun approved posts</text>
+
+    <!-- clusters bottom -->
+    <rect x="20" y="568" width="290" height="172" rx="20" fill="#8b5cff" fill-opacity=".2" stroke="#8b5cff" stroke-width="2.5"/>
+    <text class="t h" x="40" y="602">💼 Work &amp; grants</text>
+    <text class="t l" x="40" y="640">Grant Writer</text>
+    <text class="t l" x="40" y="666">Remote Grant Finder</text>
+    <use href="#clk" x="38" y="688" width="24" height="24"/>
+    <text class="t s" x="68" y="706">Weekday grants page</text>
+
+    <rect x="355" y="568" width="290" height="172" rx="20" fill="#b6ff3b" fill-opacity=".14" stroke="#b6ff3b" stroke-width="2.5"/>
+    <text class="t h" x="375" y="602">🎓 PhD</text>
+    <text class="t l" x="375" y="640">PhD</text>
+    <text class="t l" x="375" y="666">Publications</text>
+
+    <rect x="690" y="568" width="290" height="172" rx="20" fill="#ff6b4a" fill-opacity=".16" stroke="#ff6b4a" stroke-width="2.5"/>
+    <text class="t h" x="710" y="602">🏠 Life admin</text>
+    <text class="t s" x="710" y="630">Chief of Staff (general chat)</text>
+    <text class="t s" x="710" y="652">Newsletter Cleanup · Health Coach</text>
+    <use href="#clk" x="708" y="664" width="24" height="24"/>
+    <text class="t s" x="738" y="682">05:00 Today's 3s · Sun plan</text>
+    <use href="#clk" x="708" y="698" width="24" height="24"/>
+    <text class="t s" x="738" y="716">Email sync · nightly pacing</text>
+  </svg>
+  </div>
+  <p class="cap">Grok Bot is the coordinator. Group bots sit around it; heavy work goes out to coding agents. Clock icons mark scheduled routines.</p>
+</div>
+
+<article>
+  <h2>The six groups</h2>
+  <ul>
+    <li><b>✈️ Travel:</b> one bot per trip, plus a City Walks planner.</li>
+    <li><b>🗣️ Languages:</b> one merged tutor bot for Spanish, Indonesian and Japanese.</li>
+    <li><b>🎬 Content and books:</b> Data Settles It, Hand to Source, Puzzle Books, Nationhood Games, plus short-form experiments such as Micro Mysteries, Alternate History Shorts, Photo Stories and Satisfying Data.</li>
+    <li><b>💼 Work and grants:</b> a Grant Writer and a Remote Grant Finder.</li>
+    <li><b>🎓 PhD:</b> PhD and Publications.</li>
+    <li><b>🏠 Life admin:</b> a Chief of Staff general chat that coordinates, Newsletter Cleanup and a Health Coach.</li>
+  </ul>
+
+  <h2 id="routines">Routines that run on their own</h2>
+  <ul>
+    <li>Chief of Staff builds a "Today's 3s" page every morning at 05:00, and a Weekly Planning page on Sunday evenings.</li>
+    <li>A daily email-to-Google-Tasks sync that only <em>reads</em> email.</li>
+    <li>A nightly usage-pacing check against the weekly plan limit.</li>
+    <li>The Data Settles It bot: a Saturday 10:00 routine produces 20 video ideas; a Sunday 10:00 posting routine may only post videos I have approved.</li>
+    <li>The Remote Grant Finder: a grants page every weekday morning.</li>
+  </ul>
+</article>
+
+<div class="big">
+  <div class="diagram" style="padding:18px">
+    <div class="scroll">
+    <div class="week" role="table" aria-label="Weekly routine timeline">
+      <div class="h"></div><div class="h">Mon</div><div class="h">Tue</div><div class="h">Wed</div><div class="h">Thu</div><div class="h">Fri</div><div class="h">Sat</div><div class="h">Sun</div>
+
+      <div class="rl">🌅 Today's 3s · 05:00</div>
+      <div class="on" style="background:#ffb627">⏰</div><div class="on" style="background:#ffb627">⏰</div><div class="on" style="background:#ffb627">⏰</div><div class="on" style="background:#ffb627">⏰</div><div class="on" style="background:#ffb627">⏰</div><div class="on" style="background:#ffb627">⏰</div><div class="on" style="background:#ffb627">⏰</div>
+
+      <div class="rl">📥 Email → Tasks (read-only)</div>
+      <div class="on" style="background:#27d3ff">daily</div><div class="on" style="background:#27d3ff">daily</div><div class="on" style="background:#27d3ff">daily</div><div class="on" style="background:#27d3ff">daily</div><div class="on" style="background:#27d3ff">daily</div><div class="on" style="background:#27d3ff">daily</div><div class="on" style="background:#27d3ff">daily</div>
+
+      <div class="rl">🔋 Usage pacing check</div>
+      <div class="on" style="background:#b6ff3b">night</div><div class="on" style="background:#b6ff3b">night</div><div class="on" style="background:#b6ff3b">night</div><div class="on" style="background:#b6ff3b">night</div><div class="on" style="background:#b6ff3b">night</div><div class="on" style="background:#b6ff3b">night</div><div class="on" style="background:#b6ff3b">night</div>
+
+      <div class="rl">💼 Grants page · morning</div>
+      <div class="on" style="background:#8b5cff;color:#fff">✓</div><div class="on" style="background:#8b5cff;color:#fff">✓</div><div class="on" style="background:#8b5cff;color:#fff">✓</div><div class="on" style="background:#8b5cff;color:#fff">✓</div><div class="on" style="background:#8b5cff;color:#fff">✓</div><div class="off">·</div><div class="off">·</div>
+
+      <div class="rl">💡 Video ideas · 10:00</div>
+      <div class="off">·</div><div class="off">·</div><div class="off">·</div><div class="off">·</div><div class="off">·</div><div class="on" style="background:#ff4fa3">ideas</div><div class="off">·</div>
+
+      <div class="rl">✅ Approved posts · 10:00</div>
+      <div class="off">·</div><div class="off">·</div><div class="off">·</div><div class="off">·</div><div class="off">·</div><div class="off">·</div><div class="on" style="background:#ff6b4a">post</div>
+
+      <div class="rl">🗓️ Weekly Planning · evening</div>
+      <div class="off">·</div><div class="off">·</div><div class="off">·</div><div class="off">·</div><div class="off">·</div><div class="off">·</div><div class="on" style="background:#ffb627">plan</div>
+    </div>
+    </div>
+  </div>
+  <p class="cap">The routine timeline: what runs when. Posting only ever publishes videos I have already approved.</p>
+</div>
+
+<article>
+  <h2>Handoffs: the coordinator coordinates</h2>
+  <p>Grok Bot is the coordinator. Heavy coding, rendering and long drafting are handed to coding command-line agents (Claude Code, Codex and Gemini) on a shared Linux box. Other AI tools post end-of-session handoffs through a simple form that Grok Bot files. And all the bots share a common memory of my preferences and rules, so I don't repeat myself.</p>
+
+  <h2>What comes out of it</h2>
+  <ul class="tags" style="display:block">
+    <li style="display:block;margin:.5em 0;border-radius:12px;padding:8px 14px">Data Settles It episodes with open datasets on Zenodo</li>
+    <li style="display:block;margin:.5em 0;border-radius:12px;padding:8px 14px">A new Hand to Source Shorts channel</li>
+    <li style="display:block;margin:.5em 0;border-radius:12px;padding:8px 14px">Casefile puzzle books</li>
+    <li style="display:block;margin:.5em 0;border-radius:12px;padding:8px 14px">Game design docs for Nationhood</li>
+    <li style="display:block;margin:.5em 0;border-radius:12px;padding:8px 14px">Walking-route pages with lettered maps per city</li>
+    <li style="display:block;margin:.5em 0;border-radius:12px;padding:8px 14px">A daily grants page</li>
+    <li style="display:block;margin:.5em 0;border-radius:12px;padding:8px 14px">This portfolio and its open-source projects</li>
+  </ul>
+
+  <h2 id="lessons">Lessons learned</h2>
+  <ol class="lessons">
+    <li class="lesson"><b>One page per recurring report</b>Update it in place and send a short chat note with a link, rather than a new message wall each day.</li>
+    <li class="lesson"><b>Hard guardrails beat good intentions</b>Email is read-only. Nothing is booked, bought, sent or posted without my explicit OK, and the final price is shown first.</li>
+    <li class="lesson"><b>Put approval gates on publishing</b>The Sunday posting routine only posts videos I have approved.</li>
+    <li class="lesson"><b>Group and name bots clearly, and merge the ones that overlap</b>Three language bots became one; a separate to-do bot was merged into the Chief of Staff.</li>
+    <li class="lesson"><b>Let the coordinator coordinate</b>Hand heavy work to specialist coding agents.</li>
+    <li class="lesson"><b>Privacy by construction</b>Pages say "Home", never an address, and a lint check fails the build if a private word leaks.</li>
+    <li class="lesson"><b>Never invent facts</b>Write "unknown" when a source doesn't say.</li>
+    <li class="lesson"><b>Watch the usage budget</b>A nightly pacing check, and fewer runs when ahead of pace.</li>
+  </ol>
+
+  <h2 id="crew">From my setup to Grok Crew</h2>
+  <p>Every one of these lessons is really the same pattern: roles, schedules, tools, handoffs and approval gates. <b>Grok Crew</b> turns that pattern into one YAML file that anyone can run with the xAI API.</p>
+  <div class="cta">
+    <h2>Try the pattern yourself</h2>
+    <p>Define your team of Grok agents in a single file and run it.</p>
+    <div class="btns">
+      <a class="btn" href="https://davidadamshirley.github.io/grok-crew/">Grok Crew docs</a>
+      <a class="btn" href="https://github.com/davidadamshirley/grok-crew">Code on GitHub</a>
+      <a class="btn" href="index.html">← Back to portfolio</a>
+    </div>
+  </div>
+</article>
+</main>
+
+<footer><div class="wrap">
+  <p>© 2026 David Adam Shirley · <a href="https://x.com/xdas83">X</a> · <a href="https://github.com/davidadamshirley">GitHub</a></p>
+  <p>Built with Grok Bot and the xAI API.</p>
+</div></footer>
+</body>
+</html>
