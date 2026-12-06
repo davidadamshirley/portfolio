@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>How I run 25+ AI agents on Grok · David Adam Shirley</title>
-<meta name="description" content="The backstory of Grok Crew: how I organise 25+ specialised assistants on Grok Bot, with a coordinator, scheduled routines, handoffs to coding agents and hard guardrails.">
+<title>Organising specialised assistants on Grok Bot · David Adam Shirley</title>
+<meta name="description" content="A factual write-up of a Grok Bot setup: six groups of specialised assistants, a coordinator, scheduled routines, handoffs to coding agents, and how that pattern is encoded in Grok Crew.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="How I run 25+ AI agents on Grok">
-<meta property="og:description" content="Six groups, one coordinator, scheduled routines, approval gates, and the lessons that became Grok Crew.">
+<meta property="og:title" content="Organising specialised assistants on Grok Bot">
+<meta property="og:description" content="Six groups of assistants, a coordinator, scheduled routines, and the Grok Crew tool that encodes the same pattern.">
 <meta property="og:url" content="https://davidadamshirley.github.io/portfolio/case-study.html">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:site" content="@xdas83">
@@ -29,15 +29,14 @@
 </div></nav>
 
 <header class="chead"><div class="wrap">
-  <span class="eyebrow">Case study · the backstory of Grok Crew</span>
-  <h1>How I run 25+ AI agents on Grok</h1>
-  <p class="lead" style="margin-top:24px">One coordinator, six groups of specialised assistants, scheduled routines, and a few hard rules that keep it all trustworthy.</p>
+  <span class="eyebrow">Case study</span>
+  <h1>Organising specialised assistants on Grok Bot</h1>
+  <p class="lead" style="margin-top:24px">One coordinator, six groups of specialised assistants, scheduled routines, and a short list of operating rules.</p>
 </div></header>
 
 <main id="main">
 <article id="setup" class="rv">
-  <p class="pull">I don't have one giant assistant. I have 25+ small, specialised ones, each with a clear job, and one of them keeps the others coordinated.</p>
-  <p>I run 25+ specialised assistants on Grok Bot, organised into six groups. In the sidebar every bot carries its group emoji in front of its name, so I can find the right one at a glance.</p>
+  <p>This setup uses 25+ specialised assistants on Grok Bot, organised into six groups. Each one has a defined job; one of them (the Chief of Staff) coordinates the others. In the sidebar, every bot name is prefixed with its group emoji.</p>
 </article>
 
 <div class="big rv">
@@ -92,7 +91,7 @@
 <path d="M690 20h40" stroke="#ff4fa3" stroke-width="3"/>
 <text class="h" x="710" y="60">Content &amp; books</text>
 <text class="s" x="710" y="82">Data Settles It · Hand to Source</text>
-<text class="s" x="710" y="100">Puzzle Books · Nationhood Games</text>
+<text class="s" x="710" y="100">Nationhood Games</text>
 <text class="m s" x="710" y="118">+ short-form experiments</text>
 <use href="#clk" x="708" y="138" width="22" height="22"/><text class="s" x="738" y="155">Sat ideas · Sun approved posts</text>
 <rect x="20" y="568" width="290" height="172" fill="none" stroke="#9b7bff" stroke-opacity=".75" stroke-width="1"/>
@@ -123,7 +122,7 @@
   <ul>
     <li><b>Travel:</b> one bot per trip, plus a City Walks planner.</li>
     <li><b>Languages:</b> one merged tutor bot for Spanish, Indonesian and Japanese.</li>
-    <li><b>Content and books:</b> Data Settles It, Hand to Source, Puzzle Books, Nationhood Games, plus short-form experiments such as Micro Mysteries, Alternate History Shorts, Photo Stories and Satisfying Data.</li>
+    <li><b>Content and books:</b> Data Settles It, Hand to Source, Nationhood Games, plus short-form experiments such as Micro Mysteries, Alternate History Shorts, Photo Stories and Satisfying Data.</li>
     <li><b>Work and grants:</b> a Grant Writer and a Remote Grant Finder.</li>
     <li><b>PhD:</b> PhD and Publications.</li>
     <li><b>Life admin:</b> a Chief of Staff general chat that coordinates, Newsletter Cleanup and a Health Coach.</li>
@@ -179,7 +178,6 @@
   <ul class="tags">
     <li>Data Settles It episodes with open datasets on Zenodo</li>
     <li>A new Hand to Source Shorts channel</li>
-    <li>Casefile puzzle books</li>
     <li>Game design docs for Nationhood</li>
     <li>Walking-route pages with lettered maps per city</li>
     <li>A daily grants page</li>
@@ -199,11 +197,11 @@
     <li class="lesson"><b>Watch the usage budget</b>A nightly pacing check, and fewer runs when ahead of pace.</li>
   </ol>
 
-  <h2 id="crew">From my setup to Grok Crew</h2>
-  <p>Every one of these lessons is really the same pattern: roles, schedules, tools, handoffs and approval gates. <b>Grok Crew</b> turns that pattern into one YAML file that anyone can run with the xAI API.</p>
+  <h2 id="crew">Grok Crew</h2>
+  <p>The same pattern — roles, schedules, tools, handoffs and approval gates — is encoded in <b>Grok Crew</b>: one YAML file, run with a command-line tool against the xAI API.</p>
   <div class="cta">
-    <h2>Try the pattern yourself</h2>
-    <p>Define your team of Grok agents in a single file and run it.</p>
+    <h2>Grok Crew</h2>
+    <p>Documentation and source for the YAML runner.</p>
     <div class="btns">
       <a class="btn" href="https://davidadamshirley.github.io/grok-crew/">Grok Crew docs</a>
       <a class="btn" href="https://github.com/davidadamshirley/grok-crew">Code on GitHub</a>

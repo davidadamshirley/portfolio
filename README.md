@@ -1,24 +1,21 @@
 # Portfolio · David Adam Shirley
 
-Portfolio of open-source projects built with Grok and the xAI API, plus the case study "How I run 25+ AI agents on Grok" (the backstory of Grok Crew).
+A static site listing open-source projects (Mars Diary, Grok Crew, GitHub Actions and related tools) and a short case study of a Grok Bot assistant setup.
 
 **Live:** https://davidadamshirley.github.io/portfolio/
 
 ![screenshot](docs/screenshot.png)
 
 ## Pages
-- `index.html`: hero (Grok Crew), open-source GitHub Actions, project cards, featured case study, channels and creative work.
-- `case-study.html`: long-form case study with an inline SVG diagram and a weekly routine timeline.
-- `style.css`: shared styles (dark/light aware, responsive).
+- `index.html`: project list (Mars Diary, Grok Crew, GitHub Actions, other tools, channels).
+- `case-study.html`: a factual write-up of the assistant setup, with a diagram and a weekly routine timeline.
+- `style.css`: shared styles (responsive, one dark theme).
 
 ## Run locally
 ```
 python3 -m http.server
 ```
-Then open http://localhost:8000. Plain HTML/CSS, no build step, no JavaScript, no keys.
-
-## Limitations
-Static pages only; project demos live in their own repositories.
+Then open http://localhost:8000. Plain HTML/CSS, no build step, no keys.
 
 ## Licence
 MIT, see `LICENSE`.
