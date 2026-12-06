@@ -4,113 +4,135 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>David Adam Shirley · Builder with Grok</title>
-<meta name="description" content="Portfolio of David Adam Shirley: open-source projects built with Grok and the xAI API, including Grok Crew, and the story of running 25+ specialised AI assistants.">
+<meta name="description" content="Portfolio of David Adam Shirley: open-source projects built with Grok and the xAI API, including Mars Diary and Grok Crew, and the story of running 25+ specialised AI assistants.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="David Adam Shirley · Builder with Grok">
-<meta property="og:description" content="Grok Crew: define a team of Grok agents in one YAML file and run it. Plus open-source projects, GitHub Actions and creative work.">
+<meta property="og:description" content="Mars Diary, Grok Crew, GitHub Actions and creative work: open-source projects built with Grok.">
 <meta property="og:url" content="https://davidadamshirley.github.io/portfolio/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:site" content="@xdas83">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A0%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='black'/%3E%3Ccircle cx='50' cy='50' r='22' fill='none' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav class="top" aria-label="Main"><div class="wrap">
   <a class="brand" href="#top">David Adam Shirley</a>
+  <a href="#mars-diary">Mars Diary</a>
   <a href="#open-source">Open source</a>
   <a href="#projects">Projects</a>
   <a href="case-study.html">Case study</a>
   <a href="#channels">Channels</a>
 </div></nav>
 
-<header class="hero" id="top"><div class="wrap">
-  <span class="eyebrow">Hero project</span>
-  <h1><span class="grad">Grok Crew</span></h1>
-  <p class="lead">Define a team of Grok agents in one YAML file and run it.</p>
-  <div class="btns">
-    <a class="btn p" href="https://davidadamshirley.github.io/grok-crew/">Live docs</a>
-    <a class="btn s" href="https://github.com/davidadamshirley/grok-crew">Code</a>
-    <a class="btn t" href="case-study.html">Backstory</a>
+<header class="bleed hero" id="top">
+  <img class="bg" src="https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NLF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J01_1200.jpg" alt="A NASA Perseverance rover navigation camera view: the robotic arm over orange Martian ground" fetchpriority="high">
+  <div class="wrap">
+    <h1>David Adam Shirley</h1>
+    <p class="sub">Builder · I run 25+ AI agents on Grok</p>
+    <p class="small" style="margin-top:26px;max-width:46em;text-transform:none;letter-spacing:.04em;font-size:15px;color:#ccc"><strong style="font-weight:500">Hi, I'm David.</strong> I'm a builder who runs 25+ specialised AI assistants on Grok Bot for content, research, travel planning and life admin.</p>
+    <div class="scrollcue" aria-hidden="true"></div>
   </div>
-  <p class="intro"><strong>Hi, I'm David.</strong> I'm a builder who runs 25+ specialised AI assistants on Grok Bot for content, research, travel planning and life admin.</p>
-</div></header>
+  <p class="credit">Image: NASA/JPL-Caltech (via Mars Diary)</p>
+</header>
 
 <main id="main">
-<section id="open-source"><div class="wrap">
-  <span class="eyebrow">Open source for everyone</span>
-  <h2>Open source for everyone</h2>
-  <p class="lead">Two GitHub Actions that put Grok to work inside your repository.</p>
-  <div class="grid" style="margin-top:26px">
-    <div class="card" style="--c:var(--lime)">
-      <div class="ic" aria-hidden="true">🖼️</div>
-      <h3>grok-alt-text</h3>
-      <p>GitHub Action that finds images missing alt text in pull requests and suggests alt text with Grok vision as review suggestions.</p>
-      <div class="links"><a href="https://davidadamshirley.github.io/grok-alt-text/">Docs</a><a href="https://github.com/davidadamshirley/grok-alt-text">Code</a></div>
+<section id="mars-diary" class="bleed mars">
+  <img class="bg" src="https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZR3_2031_0847238225_014EBY_N0930000ZCAM04502_1100LMJ01_1200.jpg" alt="" loading="lazy">
+  <div class="wrap rv">
+    <span class="eyebrow">Mars Diary · Headline project</span>
+    <h2>What the rovers saw today</h2>
+    <p class="lead">An open, searchable plain-English archive of NASA Perseverance and Curiosity raw images, described by Grok every day. A daily Grok Bot routine fetches new images from NASA's public raw-image feeds, Grok writes a short description and tags for each, and a static site lets you browse the diary by sol or search in plain English ("layered rocks", "wheel tracks").</p>
+    <div class="btns">
+      <a class="btn" href="https://marsdiary.app/">Explore</a>
+      <a class="btn" href="https://github.com/davidadamshirley/mars-diary">Code</a>
     </div>
-    <div class="card" style="--c:var(--amber)">
-      <div class="ic" aria-hidden="true">🏷️</div>
-      <h3>grok-triage</h3>
-      <p>GitHub Action for maintainers: suggests labels, flags likely duplicates, asks for missing repro details and drafts a first reply. Posts nothing public by default.</p>
-      <div class="links"><a href="https://davidadamshirley.github.io/grok-triage/">Docs</a><a href="https://github.com/davidadamshirley/grok-triage">Code</a></div>
-    </div>
+    <p class="small" style="margin-top:30px">Not affiliated with NASA. Images NASA/JPL-Caltech.</p>
+  </div>
+</section>
+
+<section id="crew" class="crew"><div class="wrap rv">
+  <span class="eyebrow">Hero project · Grok Crew</span>
+  <h2>One YAML file.<br>A whole crew.</h2>
+  <p class="lead" style="margin-top:22px">Define a team of Grok agents in one YAML file and run it.</p>
+  <div class="btns">
+    <a class="btn" href="https://davidadamshirley.github.io/grok-crew/">Docs</a>
+    <a class="btn" href="https://github.com/davidadamshirley/grok-crew">Code</a>
+    <a class="btn" href="case-study.html">Backstory</a>
   </div>
 </div></section>
 
-<section id="projects" class="alt"><div class="wrap">
-  <span class="eyebrow">Open-source projects built with Grok</span>
-  <h2>Things I've built</h2>
+<section id="open-source"><div class="wrap">
+  <div class="rv"><span class="eyebrow">Two GitHub Actions</span>
+  <h2>Open source for everyone</h2>
+  <p class="lead" style="margin-top:20px">Two GitHub Actions that put Grok to work inside your repository.</p></div>
+  <div class="grid two">
+    <div class="card a rv" style="--c:#b6ff3b"><h3>grok-alt-text</h3>
+      <p>GitHub Action that finds images missing alt text in pull requests and suggests alt text with Grok vision as review suggestions.</p>
+      <div class="links"><a href="https://davidadamshirley.github.io/grok-alt-text/">Docs</a><a href="https://github.com/davidadamshirley/grok-alt-text">Code</a></div></div>
+    <div class="card a rv" style="--c:#ffb627"><h3>grok-triage</h3>
+      <p>GitHub Action for maintainers: suggests labels, flags likely duplicates, asks for missing repro details and drafts a first reply. Posts nothing public by default.</p>
+      <div class="links"><a href="https://davidadamshirley.github.io/grok-triage/">Docs</a><a href="https://github.com/davidadamshirley/grok-triage">Code</a></div></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="rv"><span class="eyebrow">Open-source projects built with Grok</span>
+  <h2>Things I've built</h2></div>
   <div class="grid">
-    <div class="card" style="--c:var(--violet)"><div class="ic" aria-hidden="true">🧑‍🚀</div><h3>grok-crew</h3>
+    <div class="card a rv" style="--c:#8b5cff"><h3>grok-crew</h3>
       <p>YAML-defined teams of Grok agents with schedules, tools and handoffs; Python CLI with dry-run mode.</p>
       <div class="links"><a href="https://davidadamshirley.github.io/grok-crew/">Demo</a><a href="https://github.com/davidadamshirley/grok-crew">Code</a></div></div>
-    <div class="card" style="--c:var(--cyan)"><div class="ic" aria-hidden="true">🌍</div><h3>source-tracer</h3>
+    <div class="card a rv" style="--c:#27d3ff"><h3>source-tracer</h3>
       <p>Enter a product, Grok traces where its parts and materials come from; world map of origins + a 60-second Short script.</p>
       <div class="links"><a href="https://davidadamshirley.github.io/source-tracer/">Demo</a><a href="https://github.com/davidadamshirley/source-tracer">Code</a></div></div>
-    <div class="card" style="--c:var(--coral)"><div class="ic" aria-hidden="true">⚖️</div><h3>settle-it</h3>
+    <div class="card a rv" style="--c:#ff6b4a"><h3>settle-it</h3>
       <p>Paste a claim; Grok with live web search returns sources, a chart and a one-line verdict.</p>
       <div class="links"><a href="https://davidadamshirley.github.io/settle-it/">Demo</a><a href="https://github.com/davidadamshirley/settle-it">Code</a></div></div>
-    <div class="card" style="--c:var(--pink)"><div class="ic" aria-hidden="true">🧰</div><h3>grok-bot-skills-pack</h3>
+    <div class="card a rv" style="--c:#ff4fa3"><h3>grok-bot-skills-pack</h3>
       <p>Open library of reusable agent skill and routine templates (house-style report pages, inbox-to-tasks sync, trip planner pages).</p>
       <div class="links"><a href="https://davidadamshirley.github.io/grok-bot-skills-pack/">Demo</a><a href="https://github.com/davidadamshirley/grok-bot-skills-pack">Code</a></div></div>
-    <div class="card" style="--c:var(--lime)"><div class="ic" aria-hidden="true">🚶</div><h3>walk-planner</h3>
+    <div class="card a rv" style="--c:#b6ff3b"><h3>walk-planner</h3>
       <p>City + days → free-first walking routes with lettered stops (A = start) and Google Maps walking links per day.</p>
       <div class="links"><a href="https://davidadamshirley.github.io/walk-planner/">Demo</a><a href="https://github.com/davidadamshirley/walk-planner">Code</a></div></div>
-    <div class="card" style="--c:var(--amber)"><div class="ic" aria-hidden="true">🧩</div><h3>puzzle-forge</h3>
+    <div class="card a rv" style="--c:#ffb627"><h3>puzzle-forge</h3>
       <p>Pick a theme; Grok writes original logic puzzles and lays them out as a print-ready PDF puzzle book with solutions.</p>
       <div class="links"><a href="https://davidadamshirley.github.io/puzzle-forge/">Demo</a><a href="https://github.com/davidadamshirley/puzzle-forge">Code</a></div></div>
-    <div class="card" style="--c:var(--violet)"><div class="ic" aria-hidden="true">🎯</div><h3>free-prize-radar</h3>
+    <div class="card a rv" style="--c:#8b5cff"><h3>free-prize-radar</h3>
       <p>Grok searches for free-to-enter grants and competitions and ranks them by deadline and prize value.</p>
       <div class="links"><a href="https://davidadamshirley.github.io/free-prize-radar/">Demo</a><a href="https://github.com/davidadamshirley/free-prize-radar">Code</a></div></div>
+    <div class="card a rv" style="--c:#ff6b4a"><h3>mars-diary</h3>
+      <p>Searchable plain-English archive of NASA Perseverance and Curiosity raw images, described daily by Grok via a daily Grok Bot routine.</p>
+      <div class="links"><a href="https://marsdiary.app/">Demo</a><a href="https://github.com/davidadamshirley/mars-diary">Code</a></div></div>
   </div>
   <p class="note">Every demo runs in sample mode without a key, or live with your own xAI API key.</p>
 </div></section>
 
-<section id="case"><div class="wrap">
-  <div class="feature">
-    <div>
-      <span class="eyebrow" style="color:#fff">Featured case study</span>
-      <h2>How I run 25+ AI agents on Grok</h2>
-      <p>Six groups of assistants, a coordinator, hand-offs to coding agents, scheduled routines and the lessons that shaped Grok Crew.</p>
-      <a class="btn" href="case-study.html">Read the case study</a>
-    </div>
-    <div class="mini" aria-hidden="true">coordinator → group bots<br>coordinator → coding agents<br>routines ⏰ + approval gates ✅<br>one page per report 📄</div>
-  </div>
+<section id="case" class="case"><div class="wrap rv">
+  <span class="eyebrow">Featured case study</span>
+  <h2>How I run 25+ AI agents on Grok</h2>
+  <p>Six groups of assistants, a coordinator, hand-offs to coding agents, scheduled routines and the lessons that shaped Grok Crew.</p>
+  <p class="flow" aria-hidden="true">Coordinator → group bots<br>Coordinator → coding agents<br>Routines + approval gates<br>One page per report</p>
+  <div class="btns"><a class="btn" href="case-study.html">Read the case study</a></div>
 </div></section>
 
-<section id="channels" class="alt"><div class="wrap">
-  <span class="eyebrow">Channels &amp; creative work</span>
-  <h2>Beyond code</h2>
+<section id="channels"><div class="wrap">
+  <div class="rv"><span class="eyebrow">Channels &amp; creative work</span>
+  <h2>Beyond code</h2></div>
   <div class="grid">
-    <div class="card" style="--c:var(--cyan)"><div class="ic" aria-hidden="true">📊</div><h3>Data Settles It</h3>
+    <div class="card a rv" style="--c:#27d3ff"><h3>Data Settles It</h3>
       <p>YouTube channel of data-driven ranking videos (e.g. Formula One teammate ranking, European city safety, air quality trends in 441 cities, deadliest animals). Every episode's full dataset is published openly on Zenodo.</p>
       <div class="links"><a href="https://www.youtube.com/@DataSettlesIt">YouTube</a><a href="https://zenodo.org/communities/datasettlesit/records">Open datasets</a></div></div>
-    <div class="card" style="--c:var(--pink)"><div class="ic" aria-hidden="true">🎬</div><h3>Hand to Source</h3>
+    <div class="card a rv" style="--c:#ff4fa3"><h3>Hand to Source</h3>
       <p>New channel of short videos tracing where everyday products and their materials come from.</p>
       <div class="links"><a href="https://www.youtube.com/@handtosource">YouTube</a></div></div>
-    <div class="card" style="--c:var(--amber)"><div class="ic" aria-hidden="true">🏛️</div><h3>Nationhood</h3>
+    <div class="card a rv" style="--c:#ffb627"><h3>Nationhood</h3>
       <p>A historically grounded 2D strategy game series in development (Godot 4).</p></div>
-    <div class="card" style="--c:var(--lime)"><div class="ic" aria-hidden="true">📚</div><h3>Puzzle books</h3>
+    <div class="card a rv" style="--c:#b6ff3b"><h3>Puzzle books</h3>
       <p>Casefile logic-puzzle books for Amazon KDP.</p></div>
   </div>
 </div></section>
@@ -120,5 +142,11 @@
   <p>© 2026 David Adam Shirley · <a href="https://x.com/xdas83">X</a> · <a href="https://github.com/davidadamshirley">GitHub</a></p>
   <p>Built with Grok Bot and the xAI API.</p>
 </div></footer>
+<script>
+(function(){var els=document.querySelectorAll('.rv');
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+els.forEach(function(e){io.observe(e)});})();
+</script>
 </body>
 </html>
